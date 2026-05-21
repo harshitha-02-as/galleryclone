@@ -1,26 +1,22 @@
 import ReactDOM from "react-dom/client";
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 
-import Home from "./Home";
-import Explore from "./Explore";
-import Profile from "./Profile";
-import History from "./History";
+import Captured from "./Captured";
+import Yourimages from "./Yourimages";
+
 
 function App() {
   return (
     <BrowserRouter>
       <nav style={{ display:"flex",gap:"500px",padding:"20px"}}>
-        <Link to="/">Home  </Link>
-        <Link to="/Explore">  Explore</Link>
-        <Link to="/Profile"> Profile</Link>
-        <Link to="/History"> History</Link>
+        <Link to="/">Captured  </Link>
+        <Link to="/Yourimages">  Yourimages</Link>
       </nav>
 
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/Explore" element={<Explore />} />
-        <Route path="/Profile" element={<Profile/>} />
-        <Route path="/History" element={<History/>} />
+        <Route path="/" element={<Captured />} />
+        <Route path="/Yourimages" element={<Yourimages />} />
+        
       </Routes>
     </BrowserRouter>
   );
